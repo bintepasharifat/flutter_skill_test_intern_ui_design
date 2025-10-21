@@ -6,8 +6,7 @@
 // tree, read text, and verify that the values of widget properties are correct.
 
 import 'package:flutter/material.dart';
-
-import 'package:flutter_skill_test_intern/views/home_view.dart';
+import 'package:flutter_skill_test_intern_ui_design/views/home_view.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
